@@ -1,0 +1,25 @@
+# Entorno virtual
+venv/
+.venv/
+
+# Modelo entrenado (archivos grandes)
+*.keras
+*.npz
+*.h5
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dataset limpio (derivado, se regenera con clean_data.py)
+apple_quality_clean.csv
+
+# IDEs
+.vscode/
+.idea/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
